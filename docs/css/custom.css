@@ -1,0 +1,24 @@
+/* 檔案：docs/css/custom.css */
+
+/* 自訂樣式，搭配 Bootstrap 5 */
+body {
+  background: #f8fafc;
+}
+#systemTitle {
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+#addWordForm .input-group > .form-control {
+  max-width: 40%;
+}
+@media (max-width: 768px) {
+  #addWordForm .input-group > .form-control {
+    max-width: 100%;
+  }
+}
+#adminMask {
+  background: rgba(255,255,255,0.95) !important;
+}
+.toast {
+  min-width: 200px;
+}
